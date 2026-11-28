@@ -1,0 +1,18 @@
+baseURL = 'https://jcramer777.github.io/Josh-Cramer-Repo-CSC640/'
+languageCode = 'en-us'
+title = 'To-Do Task API'
+
+[[menus.main]]
+name = 'Home'
+pageRef = '/'
+weight = 10
+
+[[menus.main]]
+name = 'API'
+pageRef = '/api'
+weight = 20
+
+[[menus.main]]
+name = 'Stage 1 vs Stage 2'
+pageRef = '/stages'
+weight = 30

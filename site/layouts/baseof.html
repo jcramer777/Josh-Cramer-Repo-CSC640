@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 760px; margin: 0 auto; padding: 1rem; line-height: 1.6; color: #1a1a1a; }
+    header { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; border-bottom: 1px solid #ccc; padding-bottom: .5rem; }
+    nav a { margin-left: 1rem; }
+    pre, code { background: #f4f4f4; }
+    pre { padding: .75rem; overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #ccc; padding: .4rem .6rem; text-align: left; }
+    footer { margin-top: 2rem; border-top: 1px solid #ccc; padding-top: .5rem; font-size: .9rem; color: #555; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>{{ site.Title }}</strong>
+    <nav>{{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}</nav>
+  </header>
+  <main>{{ block "main" . }}{{ end }}</main>
+  <footer>CSC 640 HW4, Josh Cramer. Site scaffold drafted with Claude (AI); content written and verified by the author.</footer>
+</body>
+</html>
