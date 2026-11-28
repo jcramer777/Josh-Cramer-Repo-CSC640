@@ -1,6 +1,6 @@
 *.sqlite
 .DS_Store
 *.swp
-site/public/
-site/resources/_gen/
-site/.hugo_build.lock
+presentation/hugo/public/
+presentation/hugo/resources/_gen/
+presentation/hugo/.hugo_build.lock
