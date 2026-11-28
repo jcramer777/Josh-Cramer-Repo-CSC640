@@ -26,7 +26,7 @@ Plan at least two milestones. The milestones you enter here are the denominator 
 
 1. **What:** Laravel API with Sanctum running, and the shared run_tests.sh passes
 2. **When (Plan):** 11/25
-3. **When (Actual):** TBD
+3. **When (Actual):** 11/28 Thanksgiving holiday i was out of town.
 4. **Comment:** Moved from 11/23 because the peer reviews are due that day. 11/25 is the day before Thanksgiving, so I have the evening and a spare day (11/26 or 11/27) if something fails.
 
 ---
