@@ -35,7 +35,7 @@ Plan at least two milestones. The milestones you enter here are the denominator 
 
 1. **What:** Hugo site is live on GitHub Pages, published by GitHub Actions
 2. **When (Plan):** 11/30
-3. **When (Actual):** TBD
+3. **When (Actual):** 11/28
 4. **Comment:** Most of my school work happens on Mondays, since I have more time before my night job starts.
 
 ---
