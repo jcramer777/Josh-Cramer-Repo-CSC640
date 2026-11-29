@@ -44,5 +44,5 @@ Plan at least two milestones. The milestones you enter here are the denominator 
 
 1. **What:** run.sh, Docker with setup.sh, and comparison.md
 2. **When (Plan):** 12/4
-3. **When (Actual):** TBD
+3. **When (Actual):** 11/28 (run.sh, Docker + setup.sh, comparison.md, Hugo tutorial and README all done; ahead of the 12/4 plan date)
 4. **Comment:** Done by Friday so I can use the weekend to double-check all the work.
