@@ -16,3 +16,8 @@ weight = 20
 name = 'Stage 1 vs Stage 2'
 pageRef = '/stages'
 weight = 30
+
+[[menus.main]]
+name = 'Tutorial'
+pageRef = '/tutorial'
+weight = 25

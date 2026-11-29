@@ -1,9 +1,8 @@
 ---
-title: "Tutorial"
+title: "Stage 2 Tutorial"
 weight: 1
 ---
 
-# To-Do Task API, Stage 2 Tutorial
 
 The same API as Stage 1, rebuilt with **Laravel 13 + Sanctum**, started by `run.sh` or in **Docker** by `setup.sh`. Every example below was captured from the running Stage 2 API with `curl`.
 
@@ -68,7 +67,7 @@ Sanctum stores only a SHA-256 hash of the token; passwords are bcrypt hashes. Au
 curl -X POST http://localhost:8000/api/register -H "Content-Type: application/json" \
   -d '{"name":"Ada Lovelace","email":"ada@example.com","password":"secret123"}'
 ```
-```json
+```text
 201 {"success":true,"message":"User registered","data":{"id":2,"name":"Ada Lovelace","email":"ada@example.com"}}
 ```
 Failures: same email `409 {"success":false,"error":"Email is already registered"}`; bad email `400 {"success":false,"error":"email is not a valid email address"}`; short password `400 {"success":false,"error":"password must be at least 6 characters"}`.
@@ -77,7 +76,7 @@ Failures: same email `409 {"success":false,"error":"Email is already registered"
 curl -X POST http://localhost:8000/api/login -H "Content-Type: application/json" \
   -d '{"email":"ada@example.com","password":"secret123"}'
 ```
-```json
+```text
 200 {"success":true,"token":"1|neuCi4CTRwEGPx6CnEwb6uagIRTRfdqX8QUDeqOQcd749859","data":{"id":2,"name":"Ada Lovelace","email":"ada@example.com"}}
 ```
 Wrong password: `401 {"success":false,"error":"Invalid credentials"}`. (Your token will differ.)
@@ -91,7 +90,7 @@ curl http://localhost:8000/api/categories/3/tasks
 curl http://localhost:8000/api/tasks
 curl http://localhost:8000/api/tasks/1
 ```
-```json
+```text
 200 {"success":true,"data":[{"id":1,"name":"Work",...},{"id":2,"name":"Personal",...},{"id":3,"name":"School",...}],"count":3}
 200 {"success":true,"data":{"id":1,"title":"Finish HW4 plan","done":false,"category_id":3,"user_id":1,...}}
 ```
@@ -105,7 +104,7 @@ TOKEN="1|your-token-here"
 curl -X POST http://localhost:8000/api/tasks -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" -d '{"title":"Write tutorial","category_id":3}'
 ```
-```json
+```text
 201 {"success":true,"message":"Task created","data":{"id":3,"title":"Write tutorial","done":false,"category_id":3,"user_id":2,...}}
 ```
 
@@ -114,14 +113,14 @@ curl -X PUT http://localhost:8000/api/tasks/3 -H "Authorization: Bearer $TOKEN" 
   -H "Content-Type: application/json" \
   -d '{"title":"Write tutorial (done)","category_id":3,"done":true}'
 ```
-```json
+```text
 200 {"success":true,"message":"Task updated","data":{"id":3,"title":"Write tutorial (done)","done":true,...}}
 ```
 
 ```bash
 curl -X DELETE http://localhost:8000/api/tasks/3 -H "Authorization: Bearer $TOKEN"
 ```
-```json
+```text
 200 {"success":true,"message":"Task deleted","data":{"id":3,...}}
 ```
 
